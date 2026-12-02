@@ -1,0 +1,9 @@
+config.toml
+data/
+chrome_profile/
+backups/
+*.session
+__pycache__/
+debug_search.png
+debug_no_searchbar.png
+/cookies.json

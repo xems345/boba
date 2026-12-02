@@ -1,0 +1,24 @@
+# Каналы для мониторинга
+channels = [
+  "-1004474116349",   # OFM
+  "-1003769828815",   # GAME THEORY 313
+  "-1001398950444",   # 322 FINDER
+  "-1002236484755",   # dophamine.bet
+  "-5507850649",      # TEST
+]
+
+# Включаем видимое окно, чтобы пройти капчу
+show_browser = true
+chrome_profile_path = "./chrome_profile"
+
+timezone = "Europe/Minsk"
+default_language = "en"
+initial_history_hours = 24
+catchup_notify_hours = 6
+repost_window_hours = 48
+
+# OCR (Tesseract)
+ocr_languages = "eng+rus"
+
+backup_keep = 14
+backup_to_bot = false
